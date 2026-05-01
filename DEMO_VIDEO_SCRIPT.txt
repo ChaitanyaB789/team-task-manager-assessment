@@ -1,0 +1,27 @@
+Demo Video Script - Team Task Manager
+
+Hello, my name is Chaitanya B. This is my full-stack assessment project called Team Task Manager.
+
+This application helps teams create projects, assign tasks, and track progress with role-based access control.
+
+First, I will create an Admin account using the signup page. The Admin role has permission to create projects and assign tasks.
+
+Now I will create a Member account. Members can view assigned tasks and update their task status.
+
+After logging in as Admin, the dashboard displays total tasks, pending tasks, in-progress tasks, completed tasks, and overdue tasks.
+
+Now I am creating a new project and adding the member to this project.
+
+Next, I am creating a task, selecting the project, assigning it to the member, and adding a due date.
+
+The task is now visible in the task list with the current status as Pending.
+
+Now I will logout and login as the Member. The Member can only see tasks assigned to them.
+
+The Member updates the task status from Pending to In Progress or Completed.
+
+Finally, I will login again as Admin and show that the dashboard and task status are updated.
+
+The application uses React for frontend, Node.js and Express for backend, MongoDB for database, JWT for authentication, and Railway for deployment.
+
+Thank you.
