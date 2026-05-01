@@ -20,11 +20,12 @@ app.get('/api/health', (req, res) => {
   res.json({ status: 'OK', message: 'Team Task Manager API is running' });
 });
 
-const clientDist = path.join(__dirname, '../client/dist');
-app.use(express.static(clientDist));
-app.get('*', (req, res) => {
-  if (req.path.startsWith('/api')) return res.status(404).json({ message: 'API route not found' });
-  res.sendFile(path.join(clientDist, 'index.html'));
+app.get('/', (req, res) => {
+  res.json({ message: 'Team Task Manager Backend API is running' });
+});
+
+app.use((req, res) => {
+  res.status(404).json({ message: 'Route not found' });
 });
 
 const PORT = process.env.PORT || 5000;
